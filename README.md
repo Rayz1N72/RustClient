@@ -6,12 +6,12 @@
 
 **A lightweight, fast and open-source launcher for Minecraft Bedrock Edition**
 
-[![Release](https://img.shields.io/github/v/release/Rayz1N72/RustClient-Android?style=flat-square&color=blue)](https://github.com/Rayz1N72/RustClient-Android/releases)
-[![License](https://img.shields.io/github/license/Rayz1N72/RustClient-Android?style=flat-square)](LICENSE)
-[![Downloads](https://img.shields.io/github/downloads/Rayz1N72/RustClient-Android/total.svg?style=flat-square)](https://github.com/Rayz1N72/RustClient-Android/releases)
+[![Release](https://img.shields.io/github/v/release/Rayz1N72/RustClient?style=flat-square&color=blue)](https://github.com/Rayz1N72/RustClient/releases)
+[![License](https://img.shields.io/github/license/Rayz1N72/RustClient?style=flat-square)](LICENSE)
+[![Downloads](https://img.shields.io/github/downloads/Rayz1N72/RustClient/total.svg?style=flat-square)](https://github.com/Rayz1N72/RustClient/releases)
 [![Android](https://img.shields.io/badge/Android-9.0%2B-green?style=flat-square&logo=android)](https://www.android.com/)
 
-[Download](https://github.com/Rayz1N72/RustClient-Android/releases) · [Report a Bug](https://github.com/Rayz1N72/RustClient-Android/issues) · [Contribute](#contributing)
+[Download](https://github.com/Rayz1N72/RustClient/releases) · [Report a Bug](https://github.com/Rayz1N72/RustClient/issues) · [Contribute](#contributing)
 
 </div>
 
@@ -42,7 +42,7 @@
 
 ## Installation
 
-1. Download the latest APK from the [Releases page](https://github.com/Rayz1N72/RustClient-Android/releases).
+1. Download the latest APK from the [Releases page](https://github.com/Rayz1N72/RustClient/releases).
 2. Open the APK from your browser or file manager.
 3. If prompted, allow the app to install unknown apps (**Settings > Apps > Special app access > Install unknown apps**).
 4. Tap **Install**.
@@ -66,8 +66,8 @@
 ### Steps
 
 ```bash
-git clone https://github.com/Rayz1N72/RustClient-Android.git
-cd RustClient-Android
+git clone https://github.com/Rayz1N72/RustClient.git
+cd RustClient
 ./gradlew assembleDebug
 ```
 
@@ -109,12 +109,12 @@ Distributed under the **Apache License 2.0**. See [LICENSE](LICENSE) and, where 
 
 ## Acknowledgements
 
-Thanks to the Android developer community, the open-source libraries that power this project, and all [contributors](https://github.com/Rayz1N72/RustClient-Android/graphs/contributors).
+Thanks to the Android developer community, the open-source libraries that power this project, and all [contributors](https://github.com/Rayz1N72/RustClient/graphs/contributors).
 
 ## Support
 
-- **Issues:** [GitHub Issues](https://github.com/Rayz1N72/RustClient-Android/issues)
-- **Repository:** [github.com/Rayz1N72/RustClient-Android](https://github.com/Rayz1N72/RustClient-Android)
+- **Issues:** [GitHub Issues](https://github.com/Rayz1N72/RustClient/issues)
+- **Repository:** [github.com/Rayz1N72/RustClient](https://github.com/Rayz1N72/RustClient)
 
 <div align="center">
 
