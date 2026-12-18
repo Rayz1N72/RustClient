@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Rust Client logo" width="120" />
+<img src="file_00000000086c820a9c1731b3242ef112%20(1).png" alt="Rust Client logo" width="140" />
 
 # Rust Client for Android
 
