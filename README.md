@@ -11,7 +11,7 @@
 [![Downloads](https://img.shields.io/github/downloads/Rayz1N72/RustClient/total.svg?style=flat-square)](https://github.com/Rayz1N72/RustClient/releases)
 [![Android](https://img.shields.io/badge/Android-9.0%2B-green?style=flat-square&logo=android)](https://www.android.com/)
 
-[Download](https://github.com/Rayz1N72/RustClient/releases) · [Report a Bug](https://github.com/Rayz1N72/RustClient/issues) · [Contribute](#contributing)
+[Download](https://github.com/Rayz1N72/RustClient/releases) · [Contribute](#contributing)
 
 </div>
 
