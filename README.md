@@ -7,7 +7,7 @@
 **A lightweight, fast and open-source launcher for Minecraft Bedrock Edition**
 
 [![Release](https://img.shields.io/github/v/release/Rayz1N72/RustClient?style=flat-square&color=blue)](https://github.com/Rayz1N72/RustClient/releases)
-[![License](https://img.shields.io/github/license/Rayz1N72/RustClient?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg?style=flat-square)](LICENSE)
 [![Downloads](https://img.shields.io/github/downloads/Rayz1N72/RustClient/total.svg?style=flat-square)](https://github.com/Rayz1N72/RustClient/releases)
 [![Android](https://img.shields.io/badge/Android-9.0%2B-green?style=flat-square&logo=android)](https://www.android.com/)
 
